@@ -644,7 +644,7 @@ async function loadTallyData() {
 // Parses the Daily Tally / Public sheet's CSV shape:
 // Visit Date, [Type — Advance, Type — On The Day] per ticket type,
 // Advance Total, On The Day Total, Grand Total
-const TICKET_TYPE_NAMES = ['Adult (18+)', 'Student', 'Junior (Age 5-17)', 'Child (Under 5)', 'Carer', 'Museum Member admission', 'Art Fund', 'Group'];
+const TICKET_TYPE_NAMES = ['Adult (18+)', 'Student', 'Junior (Age 5-17)', 'Child (Under 5)', 'Carer', 'Museum Member admission', 'Art Fund', 'Group', 'ICOM / Museums Association member', 'Complimentary'];
 
 function parseTallyCsv(csvText) {
   const lines = csvText.trim().split('\n').map(l => l.split(','));
