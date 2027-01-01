@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<!-- Ticket Tracker Live, page version 2.1.0 (30 Dec 2026). 2.1.0: version number added; Complimentary and ICOM rows. -->
+<!-- Ticket Tracker Live, page version 2.1.1 (1 Jan 2027). 2.1.1: Lead Time chart data link added. 2.1.0: version number added; Complimentary and ICOM rows. -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ticket Tracker Live — Trent Park House of Secrets</title>
-<meta name="version" content="2.1.0">
+<meta name="version" content="2.1.1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -585,13 +585,13 @@
   <footer id="pageFooter">
     Mock-up only — the real version pulls live figures from Shopify order data each evening and emails this tally to the Director automatically.
   </footer>
-  <div class="credit-line">Tracker created by TudorDesigns &copy; 2026 &middot; <span id="pageVersion">v2.1.0</span></div>
+  <div class="credit-line">Tracker created by TudorDesigns &copy; 2026 &middot; <span id="pageVersion">v2.1.1</span></div>
 </div>
 
 <script>
 // Page version -- bump with every change (also shown in the footer and in the browser console).
-const PAGE_VERSION = '2.1.0';
-const PAGE_VERSION_DATE = '30 Dec 2026';
+const PAGE_VERSION = '2.1.1';
+const PAGE_VERSION_DATE = '1 Jan 2027';
 try { document.getElementById('pageVersion').textContent = 'v' + PAGE_VERSION + ' (' + PAGE_VERSION_DATE + ')'; console.info('Ticket Tracker Live v' + PAGE_VERSION); } catch (e) {}
 // ---- Mock data generation (deterministic, for illustration only) ----
 const OPEN_DATE = new Date(2026, 6, 21); // 21 July 2026 (Tuesday)
@@ -626,7 +626,7 @@ const HOURLY_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vT7E-SrQ
 // Publish the "Lead Time" tab the same way (File > Share > Publish to web >
 // pick the Lead Time tab > CSV) and paste its URL here. Left empty, the
 // "How Far Ahead" section simply stays hidden.
-const LEAD_CSV_URL = '';
+const LEAD_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vT7E-SrQkZIpaE_64Z2BkP7x3qYyfSsWf5mLK2gjXrCu0WvU5PPitgttaSFQlhHZjq5frzIgoSMn5k3/pub?gid=1128808422&single=true&output=csv';
 
 // Publish the "Forward Look" tab the same way (File > Share > Publish to
 // web > pick the Forward Look tab > CSV) and paste its URL here. Left empty,
